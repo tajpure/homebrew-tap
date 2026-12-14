@@ -1,14 +1,14 @@
 class Capy < Formula
   desc "Local cross-window context sharing tool for macOS"
   homepage "https://github.com/tajpure/Capy"
-  version "0.3.3"
+  version "0.3.4"
   license "GPL-3.0-only"
 
   depends_on macos: :sonoma
   depends_on arch: :arm64
 
   url "https://github.com/tajpure/Capy/releases/download/v#{version}/capy-v#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "81b39979039fe36b5fc26112c28f122abbc2b84736b17d02a865e8f9374849af"
+  sha256 "5bd072add726f22a9d003df77b10003344bd159f6f4e71f32b05c37f37ae6a7a"
 
   def install
     bin.install "capy", "capyd"
